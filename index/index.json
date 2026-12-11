@@ -1,4 +1,189 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "DCTF 2021",
+          "path": "competitions/dctf/2021",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-001",
+                  "name": "A_Simple_SP_Box",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/001-a-simple-sp-box",
+                  "slug": "001-a-simple-sp-box"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-002",
+                  "name": "Data_Recovery",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/002-data-recovery",
+                  "slug": "002-data-recovery"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-003",
+                  "name": "Forgotten_secret",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/003-forgotten-secret",
+                  "slug": "003-forgotten-secret"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-004",
+                  "name": "Julius_ancient_script",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/004-julius-ancient-script",
+                  "slug": "004-julius-ancient-script"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-005",
+                  "name": "Just_Take_Your_Time",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/005-just-take-your-time",
+                  "slug": "005-just-take-your-time"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-006",
+                  "name": "Lockpicking",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/006-lockpicking",
+                  "slug": "006-lockpicking"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-007",
+                  "name": "Private_Encryption_Mistake",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/007-private-encryption-mistake",
+                  "slug": "007-private-encryption-mistake"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-008",
+                  "name": "Scooby-Doo",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/008-scooby-doo",
+                  "slug": "008-scooby-doo"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-009",
+                  "name": "Strong_password",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/009-strong-password",
+                  "slug": "009-strong-password"
+                },
+                {
+                  "category": "crypto",
+                  "id": "dctf-2021-main-crypto-010",
+                  "name": "This_one_is_really_basic",
+                  "path": "competitions/dctf/2021/rounds/main/crypto/010-this-one-is-really-basic",
+                  "slug": "010-this-one-is-really-basic"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dctf-2021-main-pwn-001",
+                  "name": "Baby_bof",
+                  "path": "competitions/dctf/2021/rounds/main/pwn/001-baby-bof",
+                  "slug": "001-baby-bof"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dctf-2021-main-pwn-002",
+                  "name": "Hotel_ROP",
+                  "path": "competitions/dctf/2021/rounds/main/pwn/002-hotel-rop",
+                  "slug": "002-hotel-rop"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dctf-2021-main-pwn-003",
+                  "name": "Just_another_heap",
+                  "path": "competitions/dctf/2021/rounds/main/pwn/003-just-another-heap",
+                  "slug": "003-just-another-heap"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dctf-2021-main-pwn-004",
+                  "name": "Magic_trick",
+                  "path": "competitions/dctf/2021/rounds/main/pwn/004-magic-trick",
+                  "slug": "004-magic-trick"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dctf-2021-main-pwn-005",
+                  "name": "Pinch_me",
+                  "path": "competitions/dctf/2021/rounds/main/pwn/005-pinch-me",
+                  "slug": "005-pinch-me"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dctf-2021-main-pwn-006",
+                  "name": "Pwn_sanity_check",
+                  "path": "competitions/dctf/2021/rounds/main/pwn/006-pwn-sanity-check",
+                  "slug": "006-pwn-sanity-check"
+                },
+                {
+                  "category": "pwn",
+                  "id": "dctf-2021-main-pwn-007",
+                  "name": "Readme",
+                  "path": "competitions/dctf/2021/rounds/main/pwn/007-readme",
+                  "slug": "007-readme"
+                },
+                {
+                  "category": "rev",
+                  "id": "dctf-2021-main-rev-001",
+                  "name": "Bell",
+                  "path": "competitions/dctf/2021/rounds/main/rev/001-bell",
+                  "slug": "001-bell"
+                },
+                {
+                  "category": "rev",
+                  "id": "dctf-2021-main-rev-002",
+                  "name": "Hansel_und_Gretel",
+                  "path": "competitions/dctf/2021/rounds/main/rev/002-hansel-und-gretel",
+                  "slug": "002-hansel-und-gretel"
+                },
+                {
+                  "category": "rev",
+                  "id": "dctf-2021-main-rev-003",
+                  "name": "Hercules",
+                  "path": "competitions/dctf/2021/rounds/main/rev/003-hercules",
+                  "slug": "003-hercules"
+                },
+                {
+                  "category": "rev",
+                  "id": "dctf-2021-main-rev-004",
+                  "name": "Just_In_Time",
+                  "path": "competitions/dctf/2021/rounds/main/rev/004-just-in-time",
+                  "slug": "004-just-in-time"
+                },
+                {
+                  "category": "rev",
+                  "id": "dctf-2021-main-rev-005",
+                  "name": "Tiny_interpreter",
+                  "path": "competitions/dctf/2021/rounds/main/rev/005-tiny-interpreter",
+                  "slug": "005-tiny-interpreter"
+                },
+                {
+                  "category": "rev",
+                  "id": "dctf-2021-main-rev-006",
+                  "name": "Unlimited_Power",
+                  "path": "competitions/dctf/2021/rounds/main/rev/006-unlimited-power",
+                  "slug": "006-unlimited-power"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/dctf/2021/rounds/main"
+            }
+          ],
+          "year": 2021
+        }
+      ],
+      "id": "dctf",
+      "name": "DCTF",
+      "path": "competitions/dctf"
+    }
+  ],
   "schema_version": "1.0"
 }
