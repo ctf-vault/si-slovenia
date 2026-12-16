@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: dctf
+name: DCTF
+country: SI
+organizer:
+  name: DragonSec SI
+  website: https://fri.uni-lj.si/
+website: http://dctf.dragonsec.si/
+description: DCTF is a capture-the-flag competition organised by DragonSec SI. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/632/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1361
+  url: https://ctftime.org/event/1361/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

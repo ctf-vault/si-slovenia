@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: dctf-2021
+competition_id: dctf
+year: 2021
+name: DCTF 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-05-14'
+  end: '2021-05-16'
+statistics:
+  participant_count: 171
+  challenge_count: null
+references:
+- title: CTFtime event 1361
+  url: https://ctftime.org/event/1361/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DCTF/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
